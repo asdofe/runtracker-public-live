@@ -1,12 +1,12 @@
 {
-  "milestone_m": 5000,
+  "milestone_m": 5500,
   "report_interval_m": 500,
-  "snapshot_id": "cc811a00-0515-45cc-9f83-04e8102a6961",
+  "snapshot_id": "3a8d0371-364b-46ac-b4dd-423023647632",
   "finished": false,
-  "distance_m": 5025.8,
-  "elapsed_s": 2048.2,
+  "distance_m": 5505.9,
+  "elapsed_s": 2234.9,
   "heart_rate_bpm": 142,
-  "recent_pace_s_per_km": 395.0,
-  "observed_at": "2026-12-12T14:36:32.381324+00:00",
-  "route_url": "https://raw.githubusercontent.com/asdofe/runtracker-public-live/f9170e162429c3225335a2d2c5ee491acaf37cb4/route-latest.json"
+  "recent_pace_s_per_km": 338.8,
+  "observed_at": "2026-12-12T14:39:39.096592+00:00",
+  "route_url": "https://raw.githubusercontent.com/asdofe/runtracker-public-live/74babe3c5cd536748f958bfb9bd5500cfe49eaa4/route-latest.json"
 }
