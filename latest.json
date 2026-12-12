@@ -1,3 +1,12 @@
 {
-  "status": "waiting_for_first_report"
+  "milestone_m": 500,
+  "report_interval_m": 500,
+  "snapshot_id": "080f7866-9c00-4b1b-bb60-0101328c0218",
+  "finished": false,
+  "distance_m": 515.7,
+  "elapsed_s": 317.9,
+  "heart_rate_bpm": 120,
+  "recent_pace_s_per_km": 536.2,
+  "observed_at": "2026-12-12T14:07:42.096268+00:00",
+  "route_url": "https://raw.githubusercontent.com/asdofe/runtracker-public-live/346ac6a0748df9ffc9f86d4db0a5dba4e3d46a12/route-latest.json"
 }
