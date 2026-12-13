@@ -1,17 +1,17 @@
 {
   "run_id": "b228de2e-37db-4580-bcb0-4ee0946b4435",
-  "milestone_m": 400,
+  "milestone_m": 600,
   "report_interval_m": 200,
-  "snapshot_id": "ec3299e7-28fc-42b7-ac54-0c2a22797129",
+  "snapshot_id": "e6b4f1a5-2905-4ef2-acb2-08b3875c3a2e",
   "finished": false,
-  "distance_m": 402.3,
-  "elapsed_s": 16.8,
-  "heart_rate_bpm": 150,
+  "distance_m": 609.4,
+  "elapsed_s": 25.4,
+  "heart_rate_bpm": 145,
   "recent_pace_s_per_km": 41.7,
-  "observed_at": "2026-12-13T16:28:00.148184+00:00",
-  "received_at": "2026-12-13T16:28:00.275453+00:00",
+  "observed_at": "2026-12-13T16:28:08.777030+00:00",
+  "received_at": "2026-12-13T16:28:08.904269+00:00",
   "observed_to_receive_s": 0.127,
-  "publish_started_at": "2026-12-13T16:28:00.275615+00:00",
+  "publish_started_at": "2026-12-13T16:28:08.904368+00:00",
   "simulated": true,
-  "route_url": "https://raw.githubusercontent.com/asdofe/runtracker-public-live/8ee0329f5fed31e0b5ef1c50b30cd7d0512d0b15/route-latest.json"
+  "route_url": "https://raw.githubusercontent.com/asdofe/runtracker-public-live/2192db46d9ab23d43d7c50d232ca7428c64868ba/route-latest.json"
 }
