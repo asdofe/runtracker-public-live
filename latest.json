@@ -1,15 +1,15 @@
 {
   "run_id": "4b00cb9a-63a1-44e9-a3fb-5fe3fdc8a8de",
-  "milestone_m": 2000,
+  "milestone_m": 3000,
   "report_interval_m": 1000,
-  "snapshot_id": "467fcb01-cecf-4140-ab74-748f219cbb31",
+  "snapshot_id": "1d723e61-7bb9-4e4e-9186-173d23ffc7a0",
   "finished": false,
-  "distance_m": 2001.5,
-  "elapsed_s": 878.0,
-  "heart_rate_bpm": 145,
+  "distance_m": 3002.6,
+  "elapsed_s": 1249.0,
+  "heart_rate_bpm": 140,
   "recent_pace_s_per_km": null,
-  "observed_at": "2026-12-16T13:17:24.095856+00:00",
-  "received_at": "2026-12-16T13:17:24.254073+00:00",
-  "observed_to_receive_s": 0.158,
-  "publish_started_at": "2026-12-16T13:17:24.254205+00:00"
+  "observed_at": "2026-12-16T13:23:35.095706+00:00",
+  "received_at": "2026-12-16T13:23:35.239410+00:00",
+  "observed_to_receive_s": 0.144,
+  "publish_started_at": "2026-12-16T13:23:35.239489+00:00"
 }
